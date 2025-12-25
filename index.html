@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+<link rel="stylesheet" href="style.css">
+
+
+<!-- google fonts -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+
+  <title>Frontend Mentor | Age calculator app</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+</head>
+<body>
+
+<!-- <div class="age__container">
+  <div class="calculator__inputs">
+    <div class="calculator__input">
+  
+     <label for="Day">DAY</label>
+     <input class="day__input" placeholder="DD" type="text" name="" id="">
+     
+    </div>
+    
+    <div class="calculator__input">
+
+  <label for="Month">MONTH</label>
+  <input class="month__input" placeholder="MM" type="text" name="" id="">
+  
+</div>
+
+<div class="calculator__input">
+  
+  <label for="Year">YEAR</label>
+  <input class="year__input" placeholder="YYYY" type="text" name="" id="">
+  
+</div>
+
+
+  </div>
+  
+  <a class="middle__line">
+  <hr />
+  <img class="log__arrow" src="/images/icon-arrow.svg" alt="" />
+</a>
+
+  <div class="age__wrapper">
+ <h1><span class="year">--</span> years</h1>
+ <h1><span class="month">--</span> months</h1>
+ <h1><span class="day">--</span> days</h1>
+</div> -->
+
+<div class="age__container">
+  <form action="" method="get" accept-charset="utf-8">
+      <div class="calculator__inputs">
+    <div class="calculator__input">
+  
+     <label for="Day">DAY</label>
+     <input class="day__input" placeholder="DD" maxlength="2" type="text" name="" id="">
+     
+    </div>
+    
+    <div class="calculator__input">
+
+  <label for="Month">MONTH</label>
+  <input class="month__input" placeholder="MM" maxlength="2" type="text" name="" id="">
+  
+</div>
+
+<div class="calculator__input">
+  
+  <label for="Year">YEAR</label>
+  <input class="year__input" placeholder="YYYY" maxlength="4" type="text" name="" id="">
+  
+</div>
+</div>
+
+  <div class="middle__line">
+  <hr>
+  <button class="log__arrow" type="submit"><img src="/images/icon-arrow.svg" alt="" /></button>
+</div>
+
+  <div class="age__wrapper">
+ <h1><span class="year">--</span> years</h1>
+ <h1><span class="month">--</span> months</h1>
+ <h1><span class="day">--</span> days</h1>
+</div> 
+
+  </form>
+
+</div>
+  
+  <script src="/script.js"></script>
+</body>
+</html>

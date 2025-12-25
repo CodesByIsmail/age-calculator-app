@@ -1,0 +1,15 @@
+My JS process
+
+1. Convert input value is number,
+2. Check if the input value is NaN
+3. then if true; display error: input valid number
+
+4. if false; continue to check if: day.length and month.length is <= 2, and year.length === 4. using &&
+
+5. If false; display error: input valid number 
+
+6. if true, continue to calculate the age: year, month and day.
+
+First of all: Prompt for current year, day, and month. 
+
+7. then subtract the input year, day, month from the the currents.

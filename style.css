@@ -1,0 +1,137 @@
+@layer colors{
+  :root{
+--Purple-500: hsl(259, 100%, 65%);
+--Red-400: hsl(0, 100%, 67%);
+
+/* Neutral*/
+
+--White: hsl(0, 100%, 100%);
+--Grey-100: hsl(0, 0%, 94%);
+--Grey-200: hsl(0, 0%, 86%);
+--Grey-500: hsl(0, 1%, 44%);
+--Black: hsl(0, 0%, 0%);
+  }
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body{
+  background: var(--Grey-100);
+  display: flex;
+  justify-content: center;
+align-items: center;
+height: 100vh;
+
+}
+
+h1{
+  font-size: 3rem;
+  font-style: italic;
+  font-weight: 800;
+}
+
+label{
+  color: var(--Grey-500);
+  font-weight: 700;
+  
+}
+
+.age__container {
+  background: var(--White);
+
+  width: 300px;
+  padding: 1rem;
+  
+  border-radius: 10px;
+
+  border-bottom-right-radius: 50px;
+}
+
+.calculator__inputs{
+  display: flex;
+  gap: 1rem;
+  
+  
+  margin: 3rem 0;
+}
+
+.calculator__input input{
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+  
+  background: transparent;
+  border: 1px solid var(--Grey-200);
+  padding: .8rem;
+  border-radius: 5px;
+  
+  margin-top: 1rem;
+  
+  color: var(--Black);
+  font-size: 1.25rem;
+  font-weight: 800;
+  outline: none;
+  
+}
+
+.calculator__input input:hover{
+  border-color: var(--Purple-500);
+}
+
+.calculator__input input:focus{
+  border-color: var(--Purple-500);
+}
+
+a{
+  margin: 3rem 0;
+  position: relative
+}
+
+hr{
+  border: 1px solid var(--Grey-200);
+
+}
+
+
+.middle__line img{
+  
+  background: var(--Purple-500);
+  padding: .5rem;
+  border-radius: 50%;
+  
+  position: absolute;
+left:  50%;
+top: 50%;
+transform: translate(-50%, -50%);
+}
+
+.middle__line img:active{
+  background: var(--Black);
+}
+
+.age__wrapper{
+  margin: 3rem 0;
+}
+
+span{
+  color: var(--Purple-500);
+}
+
+//Error States
+.error{
+  color: var(--Red-400);
+}
+
+.input__error{
+  border-color: var(--Red-400);
+}
+
+
+form{
+  display: flex;
+  flex-direction: column;
+}
