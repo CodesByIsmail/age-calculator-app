@@ -62,9 +62,6 @@ console.log((diffYear % (1000 * 60 * 60 * 24 * 365.25)) / 1000 * 60 * 60 * 24 )
 //  console.log('cant proceed')
 // }
 
- 
-})
-
 // const userDateArr = [year, month, day]
 
 // const currDate = new Date();
